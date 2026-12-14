@@ -1,6 +1,7 @@
-export PATH="$HOME/.cargo/bin:$HOME/.local/bin:$HOME/.deno/bin:$PATH:./node_modules/.bin"
+export PATH="$HOME/.cargo/bin:$HOME/.local/bin:$HOME/.deno/bin:$PATH:$HOME/.bun/bin/:./node_modules/.bin"
 export GOPATH="$HOME/code/go"
 export EDITOR=vim VISUAL=vim
+# shellcheck disable=SC1090
 . ~/.bashrc
 if [ "$(tty)" = "/dev/tty1" ]; then
   exec sway --unsupported-gpu

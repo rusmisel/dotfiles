@@ -17,7 +17,7 @@ nvidia-open nvidia-utils cuda ggml-cuda
 ## TODO: virt & qemu stuff?
 
 ## devshell
-bash-completion man-db man-pages arch-install-scripts lvm2 cryptsetup dosfstools btrfs-progs sshfs flashrom terminus-font bat usbutils iptables htop nvtop lsof networkmanager modemmanager wireshark-cli wireguard-tools openresolv nmap masscan rsync sigrok-cli docker docker-compose vim helix tmux git openssh texlive texlive-lang pandoc deno clang llvm lldb gdb openocd yosys rustup nvm shellcheck aerc github-cli pass kubectl k9s llama-cpp whisper-cpp
+bash-completion man-db man-pages arch-install-scripts lvm2 cryptsetup dosfstools btrfs-progs sshfs flashrom terminus-font bat usbutils iptables htop nvtop lsof networkmanager modemmanager wireshark-cli wireguard-tools openresolv openbsd-netcat nmap masscan rsync sigrok-cli docker docker-buildx buildkit docker-compose vim helix tmux git openssh texlive texlive-lang pandoc deno clang llvm lldb gdb openocd yosys rustup nvm shellcheck aerc github-cli pass kubectl k9s llama-cpp whisper-cpp
 
 ## sound
 pipewire pipewire-pulse pipewire-jack bluez bluez-utils bluez-tools playerctl mpd-mpris mpd ncmpcpp pulsemixer
