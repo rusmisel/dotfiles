@@ -79,11 +79,16 @@ bindsym Mod4+c exec whatcolor
 bindsym Mod4+p exec grim
 bindsym Mod4+Shift+p exec grim -g "$(slurp)" - | swappy -f -
 bindsym XF86AudioLowerVolume exec volume down
+bindsym Mod4+z exec volume down
 bindsym XF86AudioRaiseVolume exec volume up
+bindsym Mod4+Shift+z exec volume up
 bindsym XF86AudioMute exec volume mute
+bindsym Mod4+x exec volume mute
 bindsym XF86AudioPause exec playerctl pause
 bindsym XF86AudioPlay exec playerctl play
 bindsym Mod4+n exec playerctl play-pause
+bindsym Mod4+b exec playerctl position 10-
+bindsym Mod4+Shift+b exec playerctl position 10+
 bindsym XF86MonBrightnessDown exec brightnessctl set '5%-'
 bindsym XF86MonBrightnessUp exec brightnessctl set '5%+'
 bindsym Shift+XF86MonBrightnessDown exec brightnessctl set 1
@@ -100,10 +105,10 @@ bindsym Mod4+Ctrl+j resize grow height 128
 bindsym Mod4+Ctrl+k resize shrink height 128
 bindsym Mod4+Ctrl+l resize grow width 128
 
-bindsym Mod4+Shift+h move left 128
-bindsym Mod4+Shift+j move down 128
-bindsym Mod4+Shift+k move up 128
-bindsym Mod4+Shift+l move right 128
+bindsym Mod4+Shift+h move left 64
+bindsym Mod4+Shift+j move down 64
+bindsym Mod4+Shift+k move up 64
+bindsym Mod4+Shift+l move right 64
 
 bindsym Mod4+1 workspace number 1
 bindsym Mod4+2 workspace number 2
